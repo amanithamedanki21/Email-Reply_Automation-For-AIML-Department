@@ -193,27 +193,6 @@ This is an illustrative example. Actual replies are generated dynamically based 
 <img width="1596" height="746" alt="image-4" src="https://github.com/user-attachments/assets/f31af76a-433f-4519-9194-7e8cfd1baca1" />
 
 
-## Folder Structure
-
-```text
-aiml-email-reply-agent-n8n/
-|
-|-- assets/
-|   |-- complete-workflow.png
-|   |-- ai-agent-configuration.png
-|   |-- anthropic-chat-model.png
-|   |-- gmail-reply-configuration.png
-|   |-- generated-email-example.png
-|
-|-- workflow/
-|   |-- email-reply-agent.json
-|
-|-- README.md
-|-- .gitignore
-```
-
-Add the workflow JSON and screenshot files only if you have exported or captured them. Remove any placeholder image references for files you do not include.
-
 ## How to Use
 
 1. Clone or download this repository.
