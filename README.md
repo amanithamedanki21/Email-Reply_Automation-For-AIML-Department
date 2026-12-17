@@ -168,26 +168,30 @@ This is an illustrative example. Actual replies are generated dynamically based 
 
 ## Screenshots
 
-![alt text](image.png)
+
 ### Complete n8n Workflow
 
-![Complete n8n workflow](assets/complete-workflow.png)
+<img width="1217" height="576" alt="image" src="https://github.com/user-attachments/assets/e13abaa6-2a03-4fa2-9150-9259e3d4faca" />
+
 
 ### AI Agent Configuration
 
-![alt text](image-1.png)
+<img width="1881" height="831" alt="image-1" src="https://github.com/user-attachments/assets/120bfb6f-6f53-443a-a948-b1386699fd74" />
+
 
 ### Anthropic Chat Model Connection
 
-![alt text](image-2.png)
+<img width="1513" height="750" alt="image-2" src="https://github.com/user-attachments/assets/7b07fe80-888d-409d-a219-156e78914917" />
 
 ### Gmail Reply Configuration
 
-![alt text](image-3.png)
+<img width="1852" height="792" alt="image-3" src="https://github.com/user-attachments/assets/eae5ecb1-9241-400b-833d-ce9e193ad4da" />
+
 
 ### Example Generated Email
 
-![alt text](image-4.png)
+<img width="1596" height="746" alt="image-4" src="https://github.com/user-attachments/assets/f31af76a-433f-4519-9194-7e8cfd1baca1" />
+
 
 ## Folder Structure
 
